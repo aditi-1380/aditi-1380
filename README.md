@@ -12,5 +12,4 @@
 # 🧰 Tech Stack
 C# | .NET | SQL Server | Java | Python | HTML | CSS | JavaScript
 
-# 📫 Connect With Me
-[LinkedIn](https://www.linkedin.com/in/aditi-g-7b0049267/) | [Email](guptaditi005@gmail.com)
+

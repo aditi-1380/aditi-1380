@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Aditi 👋  
+🎓 7th Sem CSE Student | 💻 SDE Intern at Revenue Technology Services (.NET, C#)  
+🚀 Passionate about learning, building, and contributing to meaningful projects.
 
-<!--
-**aditi-1380/aditi-1380** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💬 Currently convincing C# to do what I want, not what I wrote. 💬
 
-Here are some ideas to get you started:
+# 🧠 What I’m Learning
+- C#, .NET Framework, and SQL Server
+- Building real-world backend applications
+- Writing clean, efficient code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🧰 Tech Stack
+C# | .NET | SQL Server | Java | Python | HTML | CSS | JavaScript
+
+# 📫 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/aditi-g-7b0049267/) | [Email](guptaditi005@gmail.com)
